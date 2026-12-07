@@ -28,4 +28,4 @@ npm run dev
 
 ## Deployment
 
-- Live: https://sits-sandy.vercel.app/
+- Live: https://sits.kalsooni.com
