@@ -8,8 +8,8 @@
 // replace only this data; existing cities, stations, users and bookings are left
 // alone. Departure times are relative to now (Africa/Mogadishu, UTC+3).
 //
-// Accounts: tester1..tester4@sits.kalsooni.com (USER) and
-// admin.baidoa@sits.kalsooni.com (ADMIN of the Baidoa station), email confirmed.
+// Accounts: tester1..tester4@sits.injineerdaacad.dev (USER) and
+// admin.baidoa@sits.injineerdaacad.dev (ADMIN of the Baidoa station), email confirmed.
 // Password: SAMPLE_PASSWORD from the environment, or a random one printed at the
 // end. It is never stored in this repository.
 import { execFileSync } from 'node:child_process'
@@ -35,11 +35,11 @@ const STATIONS = [
   { key: 'st-garowe', name: 'Garowe Main', city: 'Garowe', details: 'Next to Garowe livestock market' },
 ]
 const USERS = [
-  { key: 'u-admin-baidoa', email: 'admin.baidoa@sits.kalsooni.com', first: 'Abdullahi', last: 'Baidoa Admin', role: 'ADMIN', station: 'st-baidoa', phone: '+252610000101' },
-  { key: 'u-tester1', email: 'tester1@sits.kalsooni.com', first: 'Hodan', last: 'Abdi', role: 'USER', phone: '+252610000201' },
-  { key: 'u-tester2', email: 'tester2@sits.kalsooni.com', first: 'Ahmed', last: 'Warsame', role: 'USER', phone: '+252610000202' },
-  { key: 'u-tester3', email: 'tester3@sits.kalsooni.com', first: 'Fadumo', last: 'Nur', role: 'USER', phone: '+252610000203' },
-  { key: 'u-tester4', email: 'tester4@sits.kalsooni.com', first: 'Yusuf', last: 'Omar', role: 'USER', phone: '+252610000204' },
+  { key: 'u-admin-baidoa', email: 'admin.baidoa@sits.injineerdaacad.dev', first: 'Abdullahi', last: 'Baidoa Admin', role: 'ADMIN', station: 'st-baidoa', phone: '+252610000101' },
+  { key: 'u-tester1', email: 'tester1@sits.injineerdaacad.dev', first: 'Hodan', last: 'Abdi', role: 'USER', phone: '+252610000201' },
+  { key: 'u-tester2', email: 'tester2@sits.injineerdaacad.dev', first: 'Ahmed', last: 'Warsame', role: 'USER', phone: '+252610000202' },
+  { key: 'u-tester3', email: 'tester3@sits.injineerdaacad.dev', first: 'Fadumo', last: 'Nur', role: 'USER', phone: '+252610000203' },
+  { key: 'u-tester4', email: 'tester4@sits.injineerdaacad.dev', first: 'Yusuf', last: 'Omar', role: 'USER', phone: '+252610000204' },
 ]
 // station: a key from STATIONS, or the name of an existing station
 const VEHICLES = [
@@ -162,7 +162,7 @@ if (RESET_ONLY) {
 } else {
   console.log(`Created ${CITIES.length} cities (if missing), ${STATIONS.length} stations, ${VEHICLES.length} vehicles, ` +
     `${ROUTES.length} routes, ${PASSENGER_BOOKINGS.length + CARGO_BOOKINGS.length} bookings and ${USERS.length} accounts.`)
-  console.log('\nAccounts (sign in at https://sits.kalsooni.com/auth/login):')
+  console.log('\nAccounts (sign in at https://sits.injineerdaacad.dev/auth/login):')
   for (const u of USERS) console.log(`  ${u.role.padEnd(5)}  ${u.email}`)
   console.log(`  Password for all: ${PASSWORD}`)
 }
