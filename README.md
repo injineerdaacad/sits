@@ -30,4 +30,4 @@ npm run dev
 
 - Live: https://sits.injineerdaacad.dev
 
-Built by [Eng. Mohamed Ahmed Yusuf (Eng. Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
+Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
