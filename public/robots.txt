@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sits.injineerdaacad.dev/sitemap.xml
