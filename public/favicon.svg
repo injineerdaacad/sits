@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>SITS</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#059669"/></linearGradient></defs>
+  <rect width="48" height="48" rx="10" fill="url(#g)"/>
+  <path fill="#f0fdfa" d="M14 9h20a4 4 0 0 1 4 4v20a3 3 0 0 1-2 2.8V38a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-2H18v2a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-2.2A3 3 0 0 1 10 33V13a4 4 0 0 1 4-4z"/>
+  <path fill="#0369a1" d="M15 14h18a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H15a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/>
+  <circle cx="16.5" cy="30.5" r="2.2" fill="#059669"/><circle cx="31.5" cy="30.5" r="2.2" fill="#059669"/>
+</svg>
