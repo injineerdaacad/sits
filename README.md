@@ -28,4 +28,4 @@ npm run dev
 
 ## Deployment
 
-- Live: https://sits.kalsooni.com
+- Live: https://sits.injineerdaacad.dev
